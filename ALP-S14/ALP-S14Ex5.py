@@ -7,9 +7,9 @@
 
 def creation_du_tableau(xy):
     table_de_pythagore = []
-    for ligne in range(1,xy+1):
+    for ligne in range(xy+1):
         new_ligne = []
-        for colonne in range(1,xy+1):
+        for colonne in range(xy+1):
             new_ligne.append(colonne*ligne)
         table_de_pythagore.append(new_ligne)
     
