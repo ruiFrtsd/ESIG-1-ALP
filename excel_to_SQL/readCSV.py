@@ -1,6 +1,9 @@
 import os
 import pandas as pd
 
+import tkinter
+from tkinter import filedialog
+
 # Optionnel : afficher toutes les colonnes sans qu'elles soient coupées par "..."
 pd.set_option('display.max_columns', None)
 pd.set_option('display.width', 1000)
@@ -40,5 +43,5 @@ def lire_et_afficher_pandas(chemin_fichier):
 
 # --- Exemples d'utilisation ---
 if __name__ == '__main__':
-    lire_et_afficher_pandas('annual-balance-sheets-2007-2025-provisional.csv')
-    # lire_et_afficher_pandas("donnees.json")
+    print((filedialog.askopenfilename()))
+    lire_et_afficher_pandas(str(filedialog.askopenfilename()))
