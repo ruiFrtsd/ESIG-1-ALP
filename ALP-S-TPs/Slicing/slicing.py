@@ -21,3 +21,10 @@ print(nums[1:4])
 print(nums[5:8])
 print(nums[::2])
 print(nums[::-1])
+
+print()
+
+
+m = "welcome"
+
+print(m[3:5])
